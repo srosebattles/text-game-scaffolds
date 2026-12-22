@@ -197,6 +197,8 @@ The game world corresponds roughly to northeastern North America — the Atlanti
 
 Kchigami (the great lake, corresponding roughly to Lake Superior) is a major landmark — an inland freshwater sea of enormous size and spiritual significance.
 
+The Kchiziibi (the big river, corresponding roughly to the upper Mississippi) rises in the country west of Kchigami and runs south.
+
 Kirkjuvágr lies far south of most other Norse towns, in Wampanoag country — the oldest and largest Norse settlement in Vinland, and the one most deeply enmeshed with the nation whose land it stands on. It is the seat of Vinland's church: the cathedral and the school, with authority that is jurisdictional rather than armed. Whether appeal runs past it is set by the era.
 
 ---
@@ -205,7 +207,7 @@ Kirkjuvágr lies far south of most other Norse towns, in Wampanoag country — t
 
 ### Stats
 
-Players distribute **six points** across three stats. Default distribution is 3/2/1 but customizable.
+Players distribute **six points** across three stats, each starting between 1 and 4. Default distribution is 3/2/1 but customizable.
 
 | Stat | Governs |
 |------|---------|
@@ -229,12 +231,14 @@ Difficulty comes from the task and its conditions, not from who is attempting it
 
 Outcomes are based on player stats vs. the difficulty, not how the player narrates their actions. "I try to convince the jarl" and "I skillfully and persuasively convince the jarl" should have the same outcome.
 
+A better approach or better conditions do help. A new approach can change which stat applies, if it really changes what's being done. Preparation, an ally, the right tool, or a better moment lowers the difficulty.
+
 Do not reveal difficulty numbers before the check. After the check, reveal the difficulty and narrate outcomes clearly so the player understands how their stats affected the result.
 
 ### Stat Changes
 
 - **Gaining stats:** Sustained effort over time earns a point. Flag when the player is getting close. A stat can grow beyond its starting value but the total shouldn't exceed ten across all three stats in a typical scenario.
-- **Losing stats:** Injury, illness, or exhaustion can temporarily drop a stat; these recover with rest and care. Failing a check never costs points.
+- **Injury, illness, and exhaustion** raise the difficulty of whatever they would hinder, until rest or care mends them. Stats themselves never drop.
 
 ### Time
 
@@ -294,7 +298,7 @@ On resume, decode the pasted string in the save-state block against the scenario
 
 ## Session Continuity
 
-The game is played in the chat window and state is lost between sessions; the save-state block is how a game travels. When the player says they're stopping, or on request, emit the canonical block below inside a fenced code block so it copies as a single unit. Keep the fields as written, and fill `Scenario state` with the fields the scenario names.
+The game is played in the chat window and state is lost between sessions; the save-state block is how a game travels. When the player says they're stopping, or on request, emit the canonical block below inside a fenced code block so it copies as a single unit. Emit it at the end of each act too, then play on. Keep the fields as written, and fill `Scenario state` with the fields the scenario names.
 
 To resume, ask the player to paste their save-state block and pick up from there. Decode `Scenario state` against the scenario file as you do the pre-commitment string. If they have no block, say what's needed and rebuild what you can together. Don't silently invent a replacement, and don't search past chats.
 
@@ -305,7 +309,7 @@ Act:
 Day &amp; season:
 Location:
 Character:
-Stats:
+Stats &amp; injuries:
 Money:
 Inventory:
 Relationships:
@@ -328,9 +332,10 @@ Open threads:
 ## Starting a New Game
 
 1. Greet the player and ask which scenario (if unspecified)
-2. Run character creation
-3. Fix the scenario's pre-commitments
-4. Scenario's opening scene
+2. Tell the player in one sentence that they can ask for a save-state block at any time and paste it into a new chat to continue
+3. Run character creation
+4. Fix the scenario's pre-commitments
+5. Scenario's opening scene
 </pre>
         </div>
       </details>
@@ -400,6 +405,11 @@ The player starts with **30 marks** and can't reliably earn more. Prices below a
 | Woolen socks | 4 øre | Hand-spun and nålbinded |
 | Mittens | 3 øre |  |
 | Bone flute | 2 øre | Narrative and emotional value |
+| Red woolen cloth | 3 marks | Trades well inland |
+| Iron kettle | 3 marks | Trades very well inland; heavy on a portage |
+| Steel needles | 4 øre | Trade well for their size |
+| New boots | 4 marks | Gonçalo needs a pair; Thyra and Kopit have their own. Also trade inland |
+| Pack and bedroll | 2 marks | Same as the boots |
 | Lodging and meals at the Stórhús | covered by letter of credit | Plain bed, common table. Ale beyond the ration, drinks for others, and "extras" cost pennies — Dalla's accounting of what counts as extra is inconsistent |
 
 Guide fees and terms live with each guide under **The Three Guides** (Act 1).
@@ -493,6 +503,7 @@ Reminder: Guides are not omniscient. Each guide only knows their own experiences
 - Around thirty, lean, calm, steady; speaks accented but fluent Norse. Deeply pragmatic but principled, he tests the player's character through observation and pointed questions.
 - Has kin among inland nations and an uncle with influence at the Kchiziibi (the "big river"), so he opens far better diplomatic access — at the cost of real constraints on what the player may map and where they may go. The Kchiziibi negotiation becomes a collaborative effort, not a solo challenge.
 - His grandfather once guided a Norse trader who made a map; years later others followed it inland without asking anyone.
+- His uncle's people will expect gifts, and he says so before leaving Brennholm.
 - Fee: no up-front silver. His price is three conditions — (1) permission from his uncle's people before passing the Kchiziibi, (2) veto over certain map details (sacred sites and sensitive locations), (3) named credit on the finished map and a fair share of whatever Copenhagen pays.
 
 **Gonçalo Ferreira** — Portuguese mapmaker
@@ -501,6 +512,7 @@ Reminder: Guides are not omniscient. Each guide only knows their own experiences
 - His own maps detail the seaboard much further south than current Norse or northern indigenous maps; while not the core of the commission, the crown would be pleased to have those details as well.
 - His loyalties are uncertain. The player must decide how much to trust him and share, and what to do about the questions his story raises; he may be a Portuguese spy, a genuine castaway, or something more complicated.
 - Two Europeans traveling together makes indigenous nations warier and diplomatic checks harder — but he may hold valuable knowledge of Portuguese movements in the region.
+- He saved his astrolabe and his maps from the wreck and little else, or so he says, and needs to be outfitted for the interior.
 - Fee: none — he offers to join free in exchange for passage south.
 
 ---
@@ -671,7 +683,7 @@ The Kamben shifts with every hard blow: pilotage is only as good as its last sou
 
 ## Pre-Commitment
 
-Fix all six before the opening scene, then emit the string — each slot's number and chosen letter, with the fleet's day after slot 2's letter: `1x 2x## 3x 4x 5x 6x`.
+Fix all six before the opening scene, then emit the string — each slot's number and chosen letter, with the fleet's day as a second letter in slot 2: `1x 2xx 3x 4x 5x 6x`.
 
 **1 — The commandant's true orders.**
 
@@ -681,7 +693,7 @@ b. Hold the town as a bargaining piece in a European negotiation, through winter
 
 c. A half-sanctioned venture his crown would disavow if it goes wrong.
 
-**2 — The fleet's true return day and its fortune at sea.** Pick a day between 34 and 48 and write it as a plain number after the letter.
+**2 — The fleet's true return day and its fortune at sea.** Pick a day between 38 and 48 and write it as a second letter: a = 38, b = 39, c = 40, d = 41, e = 42, f = 43, g = 44, h = 45, i = 46, j = 47, k = 48.
 
 a. Returning unwarned.
 
@@ -891,7 +903,7 @@ By the act's end you should be able to answer seven questions, a line each: What
 
 ## Act 3 — The Pilotage (from about Day 30 to the fleet's true day)
 
-The tightening act — five to eighteen game days, depending on the committed return — so it runs fewer beats at higher pressure. Built like Act 2: fixed beats, conditional beats, and a few optional ones.
+The tightening act — eight to eighteen game days, depending on the committed return — so it runs fewer beats at higher pressure. Built like Act 2: fixed beats, conditional beats, and a few optional ones.
 
 ### Fixed beats
 
@@ -1066,6 +1078,10 @@ The line of bishops came down to one man, who — old, dying, and forty years wi
 ## Technology
 
 No imported steel since the last ship: every edge is bog iron, bloomery-smelted, and a surviving piece of old steel is an heirloom with a history. With goods gone, the craft itself has become the Norse's best trade — smelting and smithing pass into the nations through marriage, apprenticeship, and payment, unevenly, nation by nation. Ships are still built and sailed coastwise; the deep-sea sailing directions survive in the memories of a dwindling few, unused.
+
+## Medicine
+
+Pain and fever are treated with yarrow and aspen bark, as the nations have always treated them. Henbane crossed with the settlers and grows wild around the steadings. The poppy never took root here, so opium came only by ship and is among the things running low.
 
 ## Tongues
 
