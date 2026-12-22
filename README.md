@@ -44,6 +44,31 @@ get a stale cached copy.
 4. Add a card for it on `index.html` (including in the JSON-LD `hasPart` list).
 5. Add the page to `sitemap.xml`.
 
+## Where the games are published
+
+Each game lives in more than one place. A change to a game isn't finished until
+every copy listed for it matches.
+
+| Game | This site | Claude plugin |
+| --- | --- | --- |
+| A Fool's Errand | yes | [fools-errand-game](https://github.com/srosebattles/fools-errand-game) |
+| The Emperor of the United States | yes | [emperor-of-the-united-states-game](https://github.com/srosebattles/emperor-of-the-united-states-game) |
+| New Vinland | yes | no |
+| Ecclesiastical Politics | yes | no |
+
+When a game changes, update:
+
+1. **This site:** rebuild `downloads/<game-slug>.skill`, update the prompt text
+   on the game's page, and update `<lastmod>` in `sitemap.xml`. For
+   Ecclesiastical Politics, update the history essay pages too if
+   `history-for-humans/` changed.
+2. **The plugin repo**, if the game has one: update
+   `skills/<game-slug>/SKILL.md`, bump `version` in
+   `.claude-plugin/plugin.json`, and check that the README still describes the
+   game accurately.
+3. **The copy installed in Sarah's Claude account:** upload the new `.skill`
+   file. Editing only this copy doesn't change anything that players see.
+
 ## URLs
 
 All absolute URLs (canonical, Open Graph, JSON-LD, sitemap, robots) point at
