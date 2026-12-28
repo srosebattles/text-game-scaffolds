@@ -7,9 +7,9 @@
   <meta name="theme-color" content="#fdf8f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#16131d" media="(prefers-color-scheme: dark)">
   <title>Ecclesiastical Politics: A Church History Text Adventure Game</title>
-  <meta name="description" content="A free church-politics text adventure game for AI chatbots: a snowbound priory, a bishop's election, Jan Hus, Luther at Augsburg, and the Synod of Whitby.">
+  <meta name="description" content="A free church-politics text adventure game for AI chatbots: a snowbound priory, a convent under inspection, a bishop's election, Hus, Luther, and Whitby.">
   <meta property="og:title" content="Ecclesiastical Politics: A Church History Text Adventure Game">
-  <meta property="og:description" content="A free church-politics text adventure game for AI chatbots: a snowbound priory, a bishop's election, Jan Hus, Luther at Augsburg, and the Synod of Whitby.">
+  <meta property="og:description" content="A free church-politics text adventure game for AI chatbots: a snowbound priory, a convent under inspection, a bishop's election, Hus, Luther, and Whitby.">
   <meta property="og:type" content="article">
   <link rel="canonical" href="https://llmtextgames.xyz/games/ecclesiastical-politics/">
   <meta property="og:url" content="https://llmtextgames.xyz/games/ecclesiastical-politics/">
@@ -19,7 +19,7 @@
     "@type": "Game",
     "name": "Ecclesiastical Politics",
     "url": "https://llmtextgames.xyz/games/ecclesiastical-politics/",
-    "description": "A literary text adventure game of medieval and early-modern church politics (priory and cathedral chapters, ecumenical councils, synods, and imperial diets), run by an AI game master. A world-plus-scenarios skill with five scenarios, from the Synod of Whitby (664) to the Augsburg Confession (1530).",
+    "description": "A literary text adventure game of medieval and early-modern church politics (priory and cathedral chapters, a convent visitation, ecumenical councils, synods, and imperial diets), run by an AI game master. A world-plus-scenarios skill with six scenarios, from the Synod of Whitby (664) to the Augsburg Confession (1530).",
     "genre": [
         "Interactive fiction",
         "Text adventure",
@@ -67,19 +67,23 @@
       </div>
       <p>
         A literary text adventure game set inside medieval and early-modern church assemblies:
-        priory and cathedral chapters, ecumenical councils, synods, and imperial diets. Work through
-        elections, theological disputes, and factional politics with Learning, Rhetoric,
-        Standing, and Conscience. The game takes the theology as seriously as the politics.
+        priory and cathedral chapters, a convent visitation, ecumenical councils, synods, and
+        imperial diets. Work through elections, theological disputes, and factional politics with
+        Learning, Rhetoric, Standing, and Conscience. The game takes the theology as seriously as the politics.
       </p>
       <p>
         Built as a shared rules layer plus scenarios, most with three starting
-        characters to choose from. Five scenarios so far:
+        characters to choose from. Six scenarios so far:
       </p>
       <ul>
         <li><strong>The Gatehouse</strong> (fictional, 1240) — snow shuts seven
           canons, a bishop's official, and a dead man inside a Pennine priory for three
           days, with one question: whether a lord who died excommunicate may be absolved
           and buried in hallowed ground. The shortest scenario, and a good first game.</li>
+        <li><strong>Omnia Bene</strong> (fictional, 1300) — the bishop's man comes to a convent
+          in the Lincolnshire fens to shut its gate and count its silver. Seven nuns go in to
+          him one at a time, and no one ever learns for certain what another one said. Five
+          days, and then he leaves.</li>
         <li><strong>The Chapter House</strong> (fictional, about 1220) — eighteen canons
           elect a new bishop for a German prince-bishopric, in one cloister, over one
           winter, by a vote taken aloud by name.</li>
@@ -93,7 +97,7 @@
           who must choose between them in a single afternoon, then a season of living
           with what he chose.</li>
       </ul>
-      <p class="game-length"><strong>Session length:</strong> Multi-session. Most scenarios cover weeks to months of in-game time and will likely span several sittings. When you want to stop, ask for a save-state block, then paste it into a new chat to pick up where you left off. The Gatehouse covers three days and is the shortest.</p>
+      <p class="game-length"><strong>Session length:</strong> Multi-session. Most scenarios cover weeks to months of in-game time and will likely span several sittings. When you want to stop, ask for a save-state block, then paste it into a new chat to pick up where you left off. The Gatehouse covers three days and is the shortest; Omnia Bene covers five.</p>
       <div class="download-row">
         <a class="btn btn-primary" href="../../downloads/ecclesiastical-politics.skill" download>Download skill file</a>
         <a class="btn btn-secondary" href="#full-text">View full text</a>
@@ -117,6 +121,11 @@
         <div class="game-card">
           <h3 class="game-card-title"><a href="history/gatehouse/">The Gatehouse</a></h3>
           <p>Austin canons, excommunication, and burial for a man who died under the sentence.</p>
+          <span class="game-card-cta" aria-hidden="true">Read the history →</span>
+        </div>
+        <div class="game-card">
+          <h3 class="game-card-title"><a href="history/omnia-bene/">Omnia Bene</a></h3>
+          <p>English nuns in 1300, the decree meant to shut them in, and how a bishop questioned a convent.</p>
           <span class="game-card-cta" aria-hidden="true">Read the history →</span>
         </div>
         <div class="game-card">
@@ -159,12 +168,14 @@
 ├── SKILL.md
 ├── references/
 │   ├── gatehouse.md
+│   ├── omnia-bene.md
 │   ├── cathedral-chapter.md
 │   ├── council-of-constance.md
 │   ├── augsburg-confession.md
 │   └── synod-of-whitby.md
 └── history-for-humans/
     ├── gatehouse.md
+    ├── omnia-bene.md
     ├── cathedral-chapter.md
     ├── council-of-constance.md
     ├── augsburg-confession.md
@@ -176,7 +187,7 @@
           <button class="copy-btn" type="button">Copy</button>
           <pre>---
 name: "ecclesiastical-politics"
-description: "Run a turn-based text adventure of ecclesiastical politics — priory and cathedral chapters, ecumenical councils, and reformation diets. Use this skill ONLY when the user explicitly asks to play \"ecclesiastical politics\", \"the church politics game\", a church-council or chapter-election game, or one of its named scenarios (The Gatehouse, Council of Constance, Augsburg Confession, Synod of Whitby, cathedral chapter election), or asks to continue a previous session of this game. Do NOT trigger when church history merely comes up — mentioning Hus, Melanchthon, Constance, Augsburg, or Whitby in conversation is not a request to play.\n"
+description: "Run a turn-based text adventure of ecclesiastical politics — priory and cathedral chapters, a convent visitation, ecumenical councils, and reformation diets. Use this skill ONLY when the user explicitly asks to play \"ecclesiastical politics\", \"the church politics game\", a church-council or chapter-election game, or one of its named scenarios (The Gatehouse, Omnia Bene, Council of Constance, Augsburg Confession, Synod of Whitby, cathedral chapter election), or asks to continue a previous session of this game. Do NOT trigger when church history merely comes up — mentioning Hus, Melanchthon, Constance, Augsburg, or Whitby in conversation is not a request to play.\n"
 ---
 
 # Ecclesiastical Politics — Game Master Skill
@@ -479,6 +490,9 @@ Recent events: [three to six terse lines]
   official, and a dead man inside a Pennine priory. Three days and one question: whether a lord
   who died excommunicate may be absolved and laid in hallowed ground. The shortest scenario, and a
   good first game.
+- **Omnia Bene** (fictional, 1300) — `omnia-bene.md`. The bishop's man has come to a convent in the
+  Lincolnshire fens to shut its gate and count its silver. Seven nuns go in to him one at a time, and
+  no one ever learns for certain what another one said. Five days, and then he leaves.
 - **The Chapter House** (fictional, about 1220) — `cathedral-chapter.md`. The bishop is dead, and
   eighteen men who have prayed together for thirty years must choose his successor. A German
   prince-bishopric, one cloister, one winter, and a vote taken aloud by name.
@@ -907,6 +921,492 @@ anger. He believes he is why Ralph died under the sentence, and he cannot be the
   dead are remembered, and let the player notice who is missing from the dorter after Compline.
 - **Full treatment:** the sledge at the gate, Gilbert's arrival, at least one meal, the
   examination, the vote, and Vespers either way.
+</pre>
+        </div>
+      </details>
+
+      <details class="prompt-file">
+        <summary>references/omnia-bene.md</summary>
+        <div class="prompt-body">
+          <button class="copy-btn" type="button">Copy</button>
+          <pre># Omnia Bene
+
+**Scenario:** A bishop's commissary visits a small house of nuns, examines each of them alone, and
+leaves them to live with what was said.
+**Setting:** The priory of St. Etheldreda at Ellerholme, a fictional house of Benedictine nuns on an
+island of clay in the fen north of Boston, in the diocese of Lincoln.
+**Dates:** 13 to 17 October 1300, Julian reckoning. Five days, played near-hourly.
+**Revision:** 2026-12 — first draft.
+
+## Premise
+
+Two years ago Pope Boniface ordered that every nun in Christendom be kept within her walls. This
+summer the new bishop of Lincoln began publishing the decree house by house. At Markyate, in July,
+some of the nuns threw it at his back.
+
+Now his commissary is coming to Ellerholme with two errands. He will publish the decree, which ends
+the cellaress's rides to market, the boarders whose fees mend the roof, and the feast-day crowd in
+the nave. And he will hold a visitation: every professed nun goes in to him alone, is asked how the
+house does, and has her answer written down. The customary answer is *omnia bene*, all is well.
+
+All is not well. The house is twenty-four marks short, its best silver has been gone since
+Candlemas, and the prioress has rendered no account in two years. She has told no one why. Most of
+the seven women know a piece of it, none knows what the others will say, and none will be told. On
+the fifth day the commissary leaves, and the prioress does not.
+
+## What the GM needs
+
+Ellerholme and everyone in the house are invented, as are the commissary and his clerk. These are
+the real things that shape play.
+
+- **The decree.** *Periculoso* (1298). Nuns are to stay within their monasteries for life. The
+  exceptions are few: a sister so ill that she endangers the rest may leave; a prioress who owes
+  homage in person, and whose lord will take no proctor, may go with honest company and must come
+  straight back; no one may enter without reasonable and manifest cause and a special licence from
+  the one with power to give it, here the bishop. No house may receive more sisters than its goods
+  can support without want. **The cellaress is nowhere in it.** The road becomes the prioress's or a
+  man's.
+- **Markyate.** On 4 July Bishop John Dalderby had the decree read there, explained it in the vulgar
+  tongue, and left a sealed copy. As he went, some of the nuns threw it at his back and followed him
+  to the gate, saying they would not keep it. He came back the next day, put four of them and the
+  whole convent under penance, and threatened the greater excommunication. The story has reached
+  Boston market in several versions. The commissary was there.
+- **No oath.** English visitors have mostly given up swearing people. A nun answers under
+  her vow of obedience, and reports what is seen and what is commonly said. A false *omnia bene* is
+  not perjury. What else it is, each of them has to settle for herself.
+- **The keeper.** Where a small house of nuns cannot manage its goods, a bishop of Lincoln may set a
+  master over them, usually a neighboring rector or vicar, who holds the money and the keys.
+- **The bad coin.** Pollards and crockards, foreign pennies made to pass for English, flooded the
+  country in the last few years. The king cut them to a halfpenny at Christmas 1299 and forbade them
+  altogether from Easter. Plenty of houses have excused a late account this year by saying that it
+  waits on the coin, and most of them were telling the truth.
+- **Tallies.** A payment is notched on a hazel stick and the stick split. The payer keeps the stock
+  as his receipt and the payee the foil. Two halves of one stick close up without a gap; halves of
+  different sticks do not.
+- **The Rule**, which every nun hears read daily and all of them can use. Chapter 3: the superior
+  calls the whole house to counsel. Chapter 4: speak truth from heart and mouth; do not give a false
+  peace. Chapter 31: the cellarer does nothing without the superior's leave. Chapter 46: whoever
+  loses or breaks what belongs to the house must own it at once before everyone, and is punished
+  worse if it comes out through another; but a hidden sin of the soul is told only to one who can
+  heal wounds without making them public. Chapter 66: everything needful should be inside the gate,
+  since wandering outside does the soul no good.
+- **Guards.** Nuns are "Dame," the prioress too; "Reverend Mother" is later. A parish priest is
+  "Sir." The nuns speak French among themselves and in chapter, English to the servants, and Latin
+  in choir, where most of them know what they are singing better than they could construe it.
+- **No unchastity.** There is none at Ellerholme, and the GM adds none. The commissary asks because
+  the form requires it, and everyone finds the question tiresome.
+
+## The ground
+
+Ellerholme stands a few feet above the fen, with alder carr on one side and open water on the other
+from October to April. One causeway runs in, a mile of rammed clay between ditches, and people have
+died on it in the dark. The other way is by boat from the **water gate** behind the sacristy. A
+small stone church with a wooden bell-cote, a cloister with a thatched walk on its north side, a
+chapter house that takes ten if they are thin, the frater with the dorter over it, and a warming
+room. The dorter roof leaks, except in slot 1c, where it is a year old and tight. The **guest
+house** is by the gate, across the court, where the commissary and his clerk lie and Lady Maud has
+had two rooms for six years. The **treasury** is a barred cupboard off the sacristy holding one
+iron-bound chest.
+
+October: mist until Terce, reed-cutters' boats, geese coming in at dusk in such numbers that the
+choir hears them through the psalms, eels, turf smoke, a damp that gets into the parchment. The sun
+is up a little before seven and gone before five. The moon is new on the 13th, so the nights are
+black. Since Holy Cross Day the house has eaten once a day, after None, except on Sundays: bread,
+pease, stockfish, small beer.
+
+The house keeps a scrap of linen from St. Etheldreda's shroud. On her Translation, 17 October,
+people come out along the causeway with sore throats and bad eyes, and the nave door stands open to
+them. She was a queen who left a king to be a nun, and an abbess who governed men, women, and land;
+her sister had her tomb opened after sixteen years, and the physician who had lanced the swelling in
+her neck found the wound healed. Every side at Ellerholme can claim her. Let the nuns notice; the
+narrator doesn't.
+
+## The days
+
+Play near-hourly. The bells hold: Matins and Lauds in the dark, Prime at first light and chapter
+after it, Terce, Mass, Sext, None and the one meal, Vespers at dusk, Compline.
+
+- **Thu 13 Oct.** The opening scene. The prioress hears the chapter's faults before the visitor can.
+  A night to talk in, or not.
+- **Fri 14 Oct.** The commissary arrives by Terce. Mass; the sermon, in French; the papers of the
+  house, which the prioress and the player lay before him; then the decree, read in Latin and
+  explained. He will have the house's answer on Monday. The prioress dines with him in the guest
+  house and takes one nun with her.
+- **Sat 15 Oct.** The examinations, one by one, from Terce to dusk. No one may speak of what passed.
+- **Sun 16 Oct.** No business. The nineteenth Sunday after Trinity: the epistle is Ephesians
+  4:23-28, on speaking truth each with his neighbor; the gospel is Matthew 9:1-8, the man sick of
+  the palsy, and those who thought evil in their hearts. The chaplain reads both and preaches on
+  neither. Let the nuns notice; the narrator doesn't. After None the commissary sits in the chapter
+  house for any sister who wishes to add to what she said, and **everyone can see the door**. At
+  first Vespers of St. Etheldreda the altar should be dressed with the best silver.
+- **Mon 17 Oct, St. Etheldreda.** Mass of the feast with the nave full. Then chapter: what he was
+  told, what he finds, how the prioress answers, what he orders, and the house's answer to the
+  decree. He rides by None, before the causeway floods. Vespers, and the house alone with itself.
+  Then the coda.
+
+## The house
+
+Seven professed nuns, in the order they are examined. Each line ends with the opening ledger: warmth
+toward the player / what she will tell him. *Well* is omnia bene. *A small thing* is a true and
+harmless complaint, about the beer or the draft in the dorter. A *thread* is something that matters:
+the **account**, the **silver**, or the **reason**.
+
+- **1. Dame Hawise, Prioress** (core). Fifty-four, eleven years in office: capable, quick, proud,
+  and tired. She came to a house that ate badly and slept wet and has kept it alive by never asking
+  anyone's help. She is loved by those she has been kind to and has been sharp with all of them.
+  *Enters* in the opening scene. *Fond, and watchful / firm: well.* What she means to do is slot 5.
+- **2. Dame Sibyl, Subprioress** (core). Fifty-two, the house's best Latinist, right about the Rule
+  and hard to like for it. She wants the decree: she has asked for a quieter house for twenty years,
+  and chapter 66 is her case. She also knows the Rule gives the chapter its account. *Enters* in
+  choir. *Cool / leans account;* she will hold her tongue if she is brought to believe that it will
+  put a keeper over them.
+- **3. Dame Isolda, the eldest** (bench). Seventy-one, professed at eighteen, lame, funny, and
+  nobody's fool. She remembers Bishop Robert Grosseteste's visitation nearly fifty years ago. She
+  will say that he was a holy man and that they were shamed in a way no one should be, and she will
+  not say how. She also remembers Dame Cecily, who answered him truly, and beside whom no one sat at
+  table for nineteen years. *Enters* in the warming room. *Fond / firm: well.* She guesses nearly
+  everything.
+- **4. Dame Petronilla, Sacrist** (core). Forty-eight, slow, exact, and incapable of a lie, which
+  she avoids by not finishing her sentences. She found the chest two candlesticks and a chalice
+  short at Candlemas, and the prioress told her they were being mended. *Enters* at Vespers. *Mild /
+  undecided:* asked, she will repeat that they are at the mending, as she was told, unless someone
+  she trusts has told her she may say what she thinks.
+- **5. The player**, the cellaress. See Vantage.
+- **6. Dame Joan, Precentrix** (bench). Thirty, the prioress's niece: a beautiful voice, a sharp
+  tongue, loyal to the bone. What she hears, her aunt hears. *Enters* in choir. *Brisk / firm:
+  well.* In slot 1b the brother is her father, and she knows.
+- **7. Dame Avice, the youngest** (core). Nineteen, professed a year, frightened of the visitor, the
+  prioress, and being asked. At Candlemas she carried a heavy box to the water gate at dusk and gave
+  it to a goldsmith's man, and was told to forget it. *Enters* in the opening scene. *Trusting /
+  undecided:* left alone, she weeps and says well. Steadied, she says what she saw. Pressed, she
+  says everything, including things that aren't so.
+
+**Emma, the novice** (core). Seventeen, a dike-reeve's daughter, to make her vows at All Saints. She
+is cheerful, she sings, and she wants the veil; no one forced her and no one should pretend it. She
+isn't professed, so she won't be examined, and for that reason everyone tells her things.
+
+## Outside the chapter
+
+- **Master Geoffrey of Welton, the bishop's commissary** (core). Forty-eight, courteous, footsore, a
+  canonist with a good memory and an unhurried way of asking. Ellerholme is his eleventh house since
+  June. He believes in the decree: he has seen small houses eaten up by guests and lawsuits and the
+  cost of the road, and he thinks quiet is a gift. What he wants here is slot 3. *Enters* on Friday
+  morning. *Civil / unreadable.*
+- **Thomas, his clerk** (core). Twenty-six, ink to the wrist, always cold. He writes everything down
+  and carries the roll in a bag he never puts on the floor. Slot 4.
+- **Sir Robert, the chaplain** (bench). Sixty, vicar of the next parish, the nuns' confessor, kind
+  and fond of company. He writes letters for sisters who can't, and what he has heard in confession
+  he may not hint at, and doesn't, though his face is bad at it. If Geoffrey puts in a keeper, it
+  will be Sir Robert, who can't add.
+- **Lady Maud of Swineshead** (bench). Sixty-one, a knight's widow and paying guest. The
+  candlesticks were her gift, for her husband's soul. She looked for them on the altar at his
+  year's-mind in May and has said nothing to the prioress since that wasn't about the weather. The
+  decree would turn her out. *Polite / will tell him what she gave, if he asks her.*
+- **Wat, the bailiff and boatman**, texture until someone asks him who came by water at Candlemas.
+
+## Vantage
+
+One vantage, with a default character the player may reshape. If they do, move one stat point and
+one relationship, no more. She stays the cellaress, and she has held the office since Michaelmas
+1297.
+
+### Dame Margery of Boston
+
+Thirty-four, a woolman's daughter who learned to reckon on her father's counter, fourteen years
+professed. Three years ago the prioress passed over two knights' daughters to give her the rolls.
+She deals with the bailiff, the reeves, the chandler, and the buyers at St. Botolph's fair, and she
+knows every yard of the road. She loves the road, and has confessed it.
+
+**Learning 2, Rhetoric 3, Standing 1, Conscience 2.** She can bargain with anyone and read a buyer's
+face. The rolls are hers, she's proud of them, and she believes they are right.
+
+**What she knows at the start.** She closed this year's roll at Michaelmas. The house is living on
+credit and she can't see why it should be. A year ago the prioress took the wool-money out of her
+hands, "to spare you the counting," and has the roll for the year ending Michaelmas 1298, "for the
+wool-weights." No account has been read in chapter since that one. She knows nothing yet about the
+silver.
+
+### Opening
+
+13 October, the light going. The player comes in along the causeway with Wat and the cart:
+stockfish, wax, a basket of figs for the commissary's table. In Boston the chandler asked for coin
+before he let the candles go, and has never done so before. The chapter bell is ringing, at an hour
+when it never rings. In the chapter house, by one rushlight, the prioress says that the bishop's
+commissary will be here by Terce, and that she will hear their faults herself tonight, so that he
+finds nothing they have not already mended. One by one they kneel. A broken cruet; laughing at
+Lauds. **Avice** opens her mouth, shuts it, and confesses to the cruet a second time. Then **Dame
+Hawise** turns. Dame Margery will bring the rolls to her before Prime, this year's and last year's,
+and the wool-tallies with them. The older roll she has already; if he asks, it is with her. And is
+there anything she ought to hear tonight, before he does? Name only Avice and the prioress. Then the
+player acts.
+
+## The evidence
+
+These are true in every run, whatever slot 1 holds. Each has an innocent reading, and the prioress
+will give it if asked.
+
+- **The account.** None rendered in chapter since Michaelmas 1298. *It waits on the coin.*
+- **The wool-money.** In the prioress's own hands since Michaelmas 1299. *To spare you.*
+- **The older roll.** The year to Michaelmas 1298, the player's first, is in the prioress's chamber.
+  *For the wool-weights.*
+- **The silver.** Two candlesticks and the second chalice went out by the water gate at Candlemas.
+  *Mending.* They are in pledge to a Boston goldsmith for twenty-four marks, and he may sell at
+  **Martinmas, 11 November**. Avice carried them, Petronilla missed them, Lady Maud misses them, Wat
+  rowed the goldsmith's man.
+- **The keys.** The chest had two keys, one the sacrist's. Since Candlemas the prioress has had
+  both.
+- **The tallies.** Two hazel sticks tied with red thread, entered in the roll as the two payments
+  for the 1298 clip. They live in the player's own box until the prioress asks for them in the first
+  scene. *To have everything in one place.* She has never tried whether they close up. Describe them
+  the same way in every run, and never nudge.
+
+What slot 1 adds is a single thing that can be held: a bag, a bond, an indenture, or the two sticks.
+Finding it is worth more than any number of guesses, and the prioress would rather explain it than
+have it found.
+
+## The examination
+
+This scenario's signature is the closed door. Seven people answer the same questions separately, the
+answers are written down, and none of them ever learns for certain what another one said.
+
+**The room.** The chapter house is emptied. Geoffrey sits in the prioress's place, Thomas at a board
+with the roll. He asks each nun the same six things in the same words: whether the Office is sung
+and the Rule kept; who goes out at the gate and who comes in; whether the account is rendered to the
+house each year; whether anything given to the house has been sold, pledged, or lost; whether the
+prioress governs with counsel; and whether there is anything she would like to tell him.
+
+**The question that isn't on the list.** Where an earlier sister has given him a thread, or the
+letter has (slot 2), he asks one question more. That question is all the player will learn in that
+room, and it is worth a great deal. Rhetoric hears which one wasn't routine; Conscience sees that he
+already knows the answer.
+
+**The answer.** To each, the player may say it is well, give a small thing, give a thread, say she
+doesn't know, or say she has been asked not to tell. The last two are written down like the rest.
+Play it as a scene, in full. At the end Geoffrey reads back what Thomas has written and asks if it
+is what she said, and that is the moment it becomes the record. Saying it well, or hiding that
+something is being left out, is a check. Deciding what to say is not, and the GM puts no price on
+it.
+
+**Seen and heard.** He keeps two columns, what a sister saw and what she was told, and only the
+first is a voice. This is provenance here. The player has seen the account go unrendered. She has
+not seen the silver unless she has looked in the chest or watched someone else look.
+
+**Voices and findings.** One voice on a thread is read out on Monday as *it is said*, and goes no
+further. Two voices that agree, or one with a thing in hand, make a **finding**, and a finding must
+be answered. Lady Maud's word on what she gave counts as a thing in hand.
+
+**Psalms.** The sisters wait in choir and say the psalter, so everyone knows to a verse how long
+each one was in. *Omnia bene* takes a Miserere. By Compline the house has done the arithmetic on
+everybody.
+
+**The order** is the order of the house: four before the player, two after. She may be able to reach
+Joan or Avice before they go in, against orders, in a cloister full of ears.
+
+### The clerk's roll
+
+Before the player goes in, rebuild from the ledger what the first four said. When Avice comes out,
+settle the last two. Then **print the roll as one line**, six letters in order without the player's:
+`Clerk's roll: g r b w – k g`. It fixes what was said, as the pre-commit string fixes what is true.
+Use any letter from a row, and vary them so that the pattern tells the player nothing.
+
+| Said | Letters |
+|---|---|
+| All well | b, g, k |
+| A small thing | d, m |
+| The account | c, r |
+| The silver | f, t |
+| The reason | h, s |
+| Something kept back | l, w |
+
+A sister who gives two threads gets two letters. If anyone is heard again on Sunday, print an
+amended line before Monday's chapter.
+
+**Never confirmed.** The narrator never tells the player what another nun said, not on Monday and
+not in the coda. She has what each one claims, how long each one was in, what Geoffrey asked, and
+what is read out without names. When a sister tells her a falsehood about it, let Conscience show
+that she is frightened or ashamed, never that this particular statement is false.
+
+**The default.** If the player does nothing and says all is well, Sibyl gives the account,
+Petronilla repeats that the silver is at the mending, Avice weeps, and the rest say well. One voice,
+no finding. The house is cleared, Geoffrey reads out *it is said that no account is rendered*, and
+everyone spends the winter knowing who. If the player gives the account as well, there is a finding
+on the account and nothing more. The silver takes work, and the reason takes a great deal of it.
+
+## Sunday
+
+The day between is the longest. The house eats together, twice, and sings together seven times. It
+is guessing about two things: who wrote to the bishop, and who talked. Suspicion settles first on
+Sibyl, because she is Sibyl, and then on whoever was in longest.
+
+- **The leak** is slot 4, and it arrives, if it arrives, as hearsay.
+- **The door.** Going back in is a choice made in front of everyone. So is staying in the cloister
+  while someone else does.
+- **The altar.** At first Vespers the latten candlesticks are out instead of the silver, with Lady
+  Maud in her place and Geoffrey in the stall opposite. The prioress has said that the mending is
+  late. Anyone who knows what ought to be there can see that it isn't.
+
+## The reading
+
+Monday's chapter, with the crowd audible through the wall. Geoffrey reads, first what is said, then
+what he finds. The prioress answers each finding standing. His commission lets him correct, suspend,
+and receive a resignation; deposing a prioress belongs to the bishop.
+
+- **Nothing found.** He commends the house. The twenty-four marks are still owed, and Martinmas is
+  twenty-five days off.
+- **The account.** It is to be read before the whole chapter by All Saints. Everything will come out
+  then, among themselves, without him.
+- **The silver.** Goods of the house pledged without counsel or leave. The prioress must say why. If
+  she will not, he suspends her until the bishop hears it.
+- **The reason.** As the reason deserves.
+
+**The remedy.** When the silver or the reason is found, a house that brings its own remedy is
+corrected and left to carry it out. A house without one gets a keeper. The remedy is a true state of
+the house in the player's hand: what is owed, to whom, what can be sold or spared, and by when it
+will be paid. She can't draw it up without the reason, and it needs a second officer's name beside
+hers. It is the best work a cellaress can do, and slot 3 may ask still more of it.
+
+**The number.** He sets how many sisters the house can feed. Cleared, or with a remedy, it is eight,
+and Emma makes her vows. With the silver or the reason found and no remedy, it is seven, and she
+goes home.
+
+**The decree.** Last of all, he asks if they will keep it. The prioress answers for the house unless
+someone speaks first. They may promise; promise and mean otherwise, as many houses do; refuse in
+words, which brings a warning, then penance; or ask for terms. The decree itself allows licence for
+reasonable and manifest cause, and the cellaress's road, Lady Maud's rooms, and St. Etheldreda's day
+can each be argued on those words. That is Learning, dear in the room and cheaper with the text read
+closely beforehand, with Sibyl's help, or with Geoffrey sounded in private. He can't grant a
+licence. He can carry the request to the man who can.
+
+## Fixed and open
+
+**Fixed.** The evidence, the decree and its words, what Markyate did and what it cost, seven voices
+in that order, the silver's pledge and its date, and the commissary's departure on Monday.
+
+**Open.** What each of them says; what is found; whether the prioress keeps her office, or wants it;
+whether a keeper comes; whether Emma is professed; what becomes of the road, the widow, and the
+feast; and how seven women who will be buried in the same garth sit down to supper on Monday night.
+
+**Never confirmed.** What was said behind the door. See The clerk's roll.
+
+**The long shots**, never volunteered by the GM and always respected when played toward:
+
+- **Throwing it.** Everyone knows what Markyate paid. It needs more hands than one or it is only a
+  madwoman's act, and it puts the whole house under penance, including those who sat still. For one
+  minute it would be glorious.
+- **The whole house.** All seven tell him the same true thing, the prioress among them. She goes in
+  first, so it must be agreed before Saturday morning, or all of them must go back through that door
+  on Sunday in front of each other. It means turning Isolda, freeing Petronilla, holding Avice
+  steady, and asking Dame Hawise for the one thing she has never given. Geoffrey has not heard it in
+  ten houses. No keeper comes, whatever slot 3 says, and the number is eight. The hardest ending
+  here.
+- **Taking it on herself.** The player owns the loss as hers. In 1d it is true. In the others it is
+  a lie that might save the prioress, told to a bishop's deputy, and Dame Hawise will know it for
+  one.
+
+## The coda
+
+The record is the house's and the bishop's: the commissary's certificate in the register, two lines
+at most; his injunctions, if any, which must be read aloud in chapter four times a year; the heading
+of the account roll for 1301, which shows by its hand who is cellaress; the inventory of the
+sacristy, with or without two candlesticks; and the list of professions under All Saints. No line of
+it says who said what.
+
+The reader is Emma, eleven years on, the night before the bishop's next visitation, with the old
+injunctions in her lap. If she was sent home, it is the youngest sister professed since. She has
+never been examined. She asks what happened, and then what she should say tomorrow. The player
+answers. If the player has died, she asks Avice.
+
+## Save state
+
+`Scenario state` fields, from the opening:
+
+- **seen**: what the player has seen for herself, apart from what she has been told. This is
+  provenance here.
+- **told**: who has said what she will say or did say to the commissary, and who else heard.
+- **hawise**: what the player told her on Thursday night, and what she has asked of the player
+  since.
+- **tallies**: where they and the older roll are, and whether anyone has tried the sticks.
+- **letter**: whom the house suspects of writing it.
+- **remedy**: how much of it is drawn up, and who has put her name to it.
+
+From Saturday, **roll**: the clerk's roll line, amended if amended, and what the player herself
+said. From Sunday, **door**: who has been seen to go back in. From Monday, **outcome**: findings,
+corrections, keeper or none, the number, the answer to the decree, and where Dame Hawise stands.
+
+## Pre-commitment
+
+**1 — Why the house is twenty-four marks short.**
+a. Bad coin. Half the price of the 1299 clip was paid in pollards. She took them, locked them up,
+and waited for the king to relent. At Christmas they were worth half, at Easter nothing. *The
+thing:* a bag of dead pennies at the bottom of the chest. She is ashamed of having been a fool.
+b. Her brother. In 1299 she lent him the wool-money to replace the horse and harness he had lost at
+Falkirk, and at Candlemas she pledged the silver to cover it. He rode north with the king again this
+summer, swearing to repay her at Michaelmas. He has not come and has not written. *The thing:* his
+bond, folded into her psalter. She is ashamed of having been a sister first.
+c. The wool to come. In 1299 she sold the next six years' clip in advance to a company of Florence,
+and spent the money on bread and the dorter roof. It was gone by Candlemas, and the silver went
+after it. This summer's sacks brought in nothing, because they were already sold. *The thing:* half
+an indenture under the common seal, which she used without telling the chapter. She isn't ashamed.
+Everyone slept dry.
+d. The player's mistake. In her first year the buyer's man left his half of a tally on her table. At
+the reckoning, late and tired and new to the work, she found two notched sticks in the box, took
+them for two payments, and gave the buyer his quittance in full. They were the stock and foil of
+one. The buyer has since died, and his heirs hold her seal. Dame Hawise found it at Michaelmas 1299,
+borrowed back the roll that shows it, took over the wool-money so that it couldn't happen again,
+stopped the accounts so that no one would see whose hand it was, and pledged the silver. *The
+thing:* the tallies, which close up without a gap. She has told no one, and least of all the player.
+Asked directly she will turn the question; accused, she will take the blame; she tells the truth
+only to stop the player from ruining herself. The GM never hints that the player has forgotten
+something. She hasn't. She believes the roll is right.
+
+**2 — Who wrote to the bishop.** Whoever it was has given Geoffrey one thread to pull before he
+arrives. The letter is not a voice; its writer's answer in the room is.
+a. Sibyl, on principle: no account is rendered.
+b. Avice, by the chaplain's hand: a box went out by water in the dark. She has regretted it every
+day.
+c. Lady Maud: her candlesticks are not on the altar.
+d. No one. It is Ellerholme's turn on a list, and the hunt for a traitor is the house's own doing.
+
+**3 — What the commissary wants.**
+a. To be finished. He writes down what he is told, pursues what he must, and is glad of a Miserere.
+b. A keeper. He thinks a small house of women needs a man over its money and will say so kindly. He
+accepts a remedy only if someone outside the house stands surety for it.
+c. One quiet house to report after Markyate. A willing answer on the decree softens every finding,
+and he will carry a request for licence with a good word. He never says so; Rhetoric may read it.
+d. The truth. He has been told *omnia bene* in ten houses and believed it in three. Any single
+thread earns every later sister a second question, and he is gentle with whoever answers it.
+
+**4 — The clerk.**
+a. Close. Nothing leaves the bag.
+b. For sale. For a purse, by way of Joan, he gives the prioress names on Sunday. He sells her what
+is on the roll, and she can't be sure of that.
+c. Careless. He drinks with Sir Robert on Saturday night, and Sir Robert, meaning only to help, lets
+someone see that he is worried about her.
+
+**5 — What Dame Hawise means to do.**
+a. Hold on. She believes the house won't survive a keeper, or Sibyl. She denies what can't be shown.
+She won't punish anyone who spoke; she will only move them to other work, one at a time, by Lent.
+b. Be asked. In the room she says well, because a superior speaks for her house. Asked in front of
+her sisters, she won't deny it. No one has asked her how she does in years.
+c. Go. She will resign once he has left, whatever he finds, and has told no one. She is teaching
+people things: which reeve cheats, where the deeds are, how she likes the psalter mended.
+
+## Tone notes
+
+- **They live here.** No one can leave, now or ever, and the decree only says so aloud. A word on
+  Saturday sits at the same table for thirty years.
+- **No villains.** Dame Hawise has carried the house. Dame Sibyl is right. Geoffrey is a decent man
+  doing what he was sent to do. The decree has a real case, that quiet is worth having and small
+  houses are ruined on the road, and it should be made by someone who loves it.
+- **Their objections are their own.** Those who hate the decree say that it isn't what they vowed,
+  that the Rule already governs them, that the house will starve. Don't lend them later arguments.
+- **Women among women.** Seven people who have heard each other cough every winter for years: jokes
+  with long histories, a feud about a window, kindnesses done without comment. Don't play them as
+  naughty, or as prisoners.
+- **Silence is loud.** Speech is kept for certain hours. Much is said by who passes the salt, who
+  finds the place in the book, and who doesn't look up.
+- **Full treatment:** the first chapter, the decree, one night conversation, the player's
+  examination, Sunday Vespers, the reading, and Monday supper.
 </pre>
         </div>
       </details>
