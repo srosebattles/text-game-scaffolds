@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://llmtextgames.xyz/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://llmtextgames.xyz/games/fools-errand/</loc>
@@ -10,11 +10,15 @@
   </url>
   <url>
     <loc>https://llmtextgames.xyz/games/ecclesiastical-politics/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://llmtextgames.xyz/games/ecclesiastical-politics/history/gatehouse/</loc>
     <lastmod>2026-10-20</lastmod>
+  </url>
+  <url>
+    <loc>https://llmtextgames.xyz/games/ecclesiastical-politics/history/omnia-bene/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://llmtextgames.xyz/games/ecclesiastical-politics/history/cathedral-chapter/</loc>
